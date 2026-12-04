@@ -1,6 +1,7 @@
 README - Project Overview
 
 What Went Wrong, What I Have Completed:
+
 During my project I decided I want to display how through natural beauty occurrence and symbolism that nothing lasts forever, in this instance the beauty of petals dying and decaying. 
 
 Overtime I had to rotate every petal individually, which took it's time creating a full, presentable and identifiable look of a flower. I did enjoy this as I knew it would be very satisfactory when I had completed this, and it really was.
@@ -55,3 +56,4 @@ GITHUB Repository Links Related To My Project:
 -https://tom-999111.github.io/ma1805-coding-for-the-arts-experiments/Final-Project-Cont
 
 GITHUB
+
